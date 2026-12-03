@@ -1,23 +1,7 @@
 {
-  "last_updated": "2026-12-02T08:07:44.145378",
+  "last_updated": "2026-12-03T10:09:54.776486",
   "source": "Kambi CDN (La Liga)",
   "matches": [
-    {
-      "league": "İspanya La Liga",
-      "home": "Real Sociedad",
-      "away": "Real Madrid",
-      "time": "21:00",
-      "date": "02.12.2026",
-      "odds": "MS1: 6.50 | X: 5.40 | MS2: 1.40"
-    },
-    {
-      "league": "İspanya La Liga",
-      "home": "FC Barcelona",
-      "away": "Atlético Madrid",
-      "time": "23:30",
-      "date": "02.12.2026",
-      "odds": "MS1: 1.38 | X: 5.40 | MS2: 6.75"
-    },
     {
       "league": "İspanya La Liga",
       "home": "Alaves",
@@ -32,7 +16,7 @@
       "away": "Alcorcón",
       "time": "23:00",
       "date": "04.12.2026",
-      "odds": "MS1: 2.23 | X: 3.15 | MS2: 2.85"
+      "odds": "MS1: 2.55 | X: 3.30 | MS2: 2.40"
     },
     {
       "league": "İspanya La Liga",
@@ -48,7 +32,23 @@
       "away": "Levante",
       "time": "18:15",
       "date": "05.12.2026",
-      "odds": "MS1: 1.79 | X: 3.90 | MS2: 4.20"
+      "odds": "MS1: 1.80 | X: 3.90 | MS2: 4.10"
+    },
+    {
+      "league": "İspanya La Liga",
+      "home": "Barakaldo",
+      "away": "Athletic Club Bilbao II",
+      "time": "18:30",
+      "date": "05.12.2026",
+      "odds": "MS1: 2.15 | X: 3.15 | MS2: 3.00"
+    },
+    {
+      "league": "İspanya La Liga",
+      "home": "Teruel",
+      "away": "Juventud de Torremolinos CF",
+      "time": "18:30",
+      "date": "05.12.2026",
+      "odds": "MS1: 2.12 | X: 3.05 | MS2: 3.15"
     },
     {
       "league": "İspanya La Liga",
@@ -56,7 +56,39 @@
       "away": "Real Sociedad",
       "time": "20:30",
       "date": "05.12.2026",
-      "odds": "MS1: 1.70 | X: 4.40 | MS2: 4.20"
+      "odds": "MS1: 1.70 | X: 4.35 | MS2: 4.25"
+    },
+    {
+      "league": "İspanya La Liga",
+      "home": "UE Sant Andreu",
+      "away": "Algeciras CF",
+      "time": "20:45",
+      "date": "05.12.2026",
+      "odds": "MS1: 1.72 | X: 3.35 | MS2: 4.20"
+    },
+    {
+      "league": "İspanya La Liga",
+      "home": "Cultural Leonesa",
+      "away": "Racing de Ferrol",
+      "time": "20:45",
+      "date": "05.12.2026",
+      "odds": "MS1: 1.88 | X: 3.15 | MS2: 3.75"
+    },
+    {
+      "league": "İspanya La Liga",
+      "home": "UD Ourense",
+      "away": "CD Coria",
+      "time": "20:45",
+      "date": "05.12.2026",
+      "odds": "MS1: 2.60 | X: 3.05 | MS2: 2.43"
+    },
+    {
+      "league": "İspanya La Liga",
+      "home": "FC Cartagena",
+      "away": "Hércules CF",
+      "time": "23:00",
+      "date": "05.12.2026",
+      "odds": "MS1: 1.95 | X: 3.15 | MS2: 3.50"
     },
     {
       "league": "İspanya La Liga",
@@ -64,7 +96,7 @@
       "away": "Celta Vigo",
       "time": "23:00",
       "date": "05.12.2026",
-      "odds": "MS1: 1.09 | X: 11.00 | MS2: 21.00"
+      "odds": "MS1: 1.12 | X: 9.50 | MS2: 17.00"
     },
     {
       "league": "İspanya La Liga",
@@ -72,7 +104,7 @@
       "away": "Elche",
       "time": "16:00",
       "date": "06.12.2026",
-      "odds": "MS1: 2.07 | X: 3.50 | MS2: 3.45"
+      "odds": "MS1: 2.10 | X: 3.45 | MS2: 3.45"
     },
     {
       "league": "İspanya La Liga",
@@ -80,7 +112,7 @@
       "away": "Real Madrid",
       "time": "18:15",
       "date": "06.12.2026",
-      "odds": "MS1: 4.70 | X: 4.40 | MS2: 1.62"
+      "odds": "MS1: 5.00 | X: 4.40 | MS2: 1.60"
     },
     {
       "league": "İspanya La Liga",
@@ -88,7 +120,7 @@
       "away": "Valencia",
       "time": "20:30",
       "date": "06.12.2026",
-      "odds": "MS1: 2.38 | X: 3.10 | MS2: 3.25"
+      "odds": "MS1: 2.40 | X: 2.95 | MS2: 3.25"
     },
     {
       "league": "İspanya La Liga",
@@ -120,7 +152,7 @@
       "away": "Alaves",
       "time": "16:00",
       "date": "12.12.2026",
-      "odds": "MS1: 2.70 | X: 3.25 | MS2: 2.63"
+      "odds": "MS1: 2.65 | X: 3.35 | MS2: 2.60"
     },
     {
       "league": "İspanya La Liga",
@@ -128,7 +160,7 @@
       "away": "Rayo Vallecano",
       "time": "18:15",
       "date": "12.12.2026",
-      "odds": "MS1: 1.61 | X: 4.25 | MS2: 5.00"
+      "odds": "MS1: 1.62 | X: 4.20 | MS2: 5.00"
     },
     {
       "league": "İspanya La Liga",
@@ -176,7 +208,7 @@
       "away": "Osasuna",
       "time": "23:00",
       "date": "13.12.2026",
-      "odds": "MS1: 1.11 | X: 10.00 | MS2: 19.00"
+      "odds": "MS1: 1.12 | X: 9.50 | MS2: 18.00"
     },
     {
       "league": "İspanya La Liga",
