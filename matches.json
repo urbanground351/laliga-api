@@ -1,23 +1,7 @@
 {
-  "last_updated": "2026-12-04T15:53:38.249540",
+  "last_updated": "2026-12-04T22:53:32.058084",
   "source": "Kambi CDN (La Liga)",
   "matches": [
-    {
-      "league": "İspanya La Liga",
-      "home": "Alaves",
-      "away": "Espanyol",
-      "time": "23:00",
-      "date": "04.12.2026",
-      "odds": "MS1: 1.93 | X: 3.40 | MS2: 4.10"
-    },
-    {
-      "league": "İspanya La Liga",
-      "home": "Villarreal CF B",
-      "away": "Alcorcón",
-      "time": "23:00",
-      "date": "04.12.2026",
-      "odds": "MS1: 2.55 | X: 3.30 | MS2: 2.40"
-    },
     {
       "league": "İspanya La Liga",
       "home": "Racing Santander",
@@ -56,7 +40,7 @@
       "away": "Real Sociedad",
       "time": "20:30",
       "date": "05.12.2026",
-      "odds": "MS1: 1.78 | X: 4.25 | MS2: 3.85"
+      "odds": "MS1: 1.84 | X: 4.20 | MS2: 3.65"
     },
     {
       "league": "İspanya La Liga",
@@ -88,7 +72,7 @@
       "away": "Celta Vigo",
       "time": "23:00",
       "date": "05.12.2026",
-      "odds": "MS1: 1.15 | X: 9.00 | MS2: 14.00"
+      "odds": "MS1: 1.16 | X: 8.50 | MS2: 14.00"
     },
     {
       "league": "İspanya La Liga",
@@ -104,7 +88,7 @@
       "away": "Lugo",
       "time": "14:00",
       "date": "06.12.2026",
-      "odds": "MS1: 2.88 | X: 3.20 | MS2: 2.18"
+      "odds": "MS1: 3.15 | X: 3.25 | MS2: 2.04"
     },
     {
       "league": "İspanya La Liga",
@@ -112,7 +96,7 @@
       "away": "Elche",
       "time": "16:00",
       "date": "06.12.2026",
-      "odds": "MS1: 2.06 | X: 3.40 | MS2: 3.60"
+      "odds": "MS1: 2.00 | X: 3.45 | MS2: 3.75"
     },
     {
       "league": "İspanya La Liga",
@@ -136,7 +120,7 @@
       "away": "Real Madrid",
       "time": "18:15",
       "date": "06.12.2026",
-      "odds": "MS1: 5.00 | X: 4.60 | MS2: 1.57"
+      "odds": "MS1: 5.20 | X: 4.50 | MS2: 1.56"
     },
     {
       "league": "İspanya La Liga",
@@ -201,6 +185,22 @@
       "time": "18:00",
       "date": "07.12.2026",
       "odds": "MS1: 2.23 | X: 3.10 | MS2: 2.88"
+    },
+    {
+      "league": "İspanya La Liga",
+      "home": "Mirandés",
+      "away": "CD Extremadura",
+      "time": "20:15",
+      "date": "07.12.2026",
+      "odds": "MS1: 1.91 | X: 3.25 | MS2: 3.50"
+    },
+    {
+      "league": "İspanya La Liga",
+      "home": "Real Zaragoza",
+      "away": "Águilas FC",
+      "time": "22:30",
+      "date": "07.12.2026",
+      "odds": "MS1: 1.50 | X: 3.60 | MS2: 5.80"
     },
     {
       "league": "İspanya La Liga",
