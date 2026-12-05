@@ -1,78 +1,22 @@
 {
-  "last_updated": "2026-12-05T13:02:08.120236",
+  "last_updated": "2026-12-05T21:15:08.402190",
   "source": "Kambi CDN (La Liga)",
   "matches": [
     {
       "league": "İspanya La Liga",
-      "home": "Racing Santander",
-      "away": "Deportivo A Coruña",
-      "time": "16:00",
-      "date": "05.12.2026",
-      "odds": "MS1: 2.33 | X: 3.45 | MS2: 2.80"
-    },
-    {
-      "league": "İspanya La Liga",
-      "home": "Rayo Vallecano",
-      "away": "Levante",
-      "time": "18:15",
-      "date": "05.12.2026",
-      "odds": "MS1: 1.74 | X: 3.90 | MS2: 4.40"
-    },
-    {
-      "league": "İspanya La Liga",
-      "home": "Barakaldo",
-      "away": "Athletic Club Bilbao II",
-      "time": "18:30",
-      "date": "05.12.2026",
-      "odds": "MS1: 2.15 | X: 3.15 | MS2: 3.00"
-    },
-    {
-      "league": "İspanya La Liga",
-      "home": "Teruel",
-      "away": "Juventud de Torremolinos CF",
-      "time": "18:30",
-      "date": "05.12.2026",
-      "odds": "MS1: 2.12 | X: 3.05 | MS2: 3.15"
-    },
-    {
-      "league": "İspanya La Liga",
-      "home": "Villarreal",
-      "away": "Real Sociedad",
-      "time": "20:30",
-      "date": "05.12.2026",
-      "odds": "MS1: 1.94 | X: 4.00 | MS2: 3.40"
-    },
-    {
-      "league": "İspanya La Liga",
-      "home": "UE Sant Andreu",
-      "away": "Algeciras CF",
-      "time": "20:45",
-      "date": "05.12.2026",
-      "odds": "MS1: 1.72 | X: 3.35 | MS2: 4.20"
-    },
-    {
-      "league": "İspanya La Liga",
-      "home": "Cultural Leonesa",
-      "away": "Racing de Ferrol",
-      "time": "20:45",
-      "date": "05.12.2026",
-      "odds": "MS1: 1.89 | X: 3.10 | MS2: 3.75"
-    },
-    {
-      "league": "İspanya La Liga",
       "home": "FC Cartagena",
       "away": "Hércules CF",
-      "time": "23:00",
+      "time": "23:01",
       "date": "05.12.2026",
-      "odds": "MS1: 1.95 | X: 3.15 | MS2: 3.50"
+      "odds": "MS1: 1.05 | X: 10.50 | MS2: 29.00"
     },
     {
       "league": "İspanya La Liga",
       "home": "FC Barcelona",
       "away": "Celta Vigo",
-      "time": "23:00",
+      "time": "23:04",
       "date": "05.12.2026",
-      "odds": "MS1: 1.18 | X: 8.00 | MS2: 14.00"
+      "odds": "MS1: 1.08 | X: 9.50 | MS2: 26.00"
     },
     {
       "league": "İspanya La Liga",
@@ -80,7 +24,7 @@
       "away": "CD Coria",
       "time": "14:00",
       "date": "06.12.2026",
-      "odds": "MS1: 2.23 | X: 3.20 | MS2: 2.80"
+      "odds": "MS1: 2.38 | X: 3.25 | MS2: 2.55"
     },
     {
       "league": "İspanya La Liga",
@@ -88,7 +32,7 @@
       "away": "Lugo",
       "time": "14:00",
       "date": "06.12.2026",
-      "odds": "MS1: 3.15 | X: 3.25 | MS2: 2.04"
+      "odds": "MS1: 3.15 | X: 3.30 | MS2: 2.02"
     },
     {
       "league": "İspanya La Liga",
@@ -144,15 +88,7 @@
       "away": "Valencia",
       "time": "20:30",
       "date": "06.12.2026",
-      "odds": "MS1: 2.45 | X: 2.95 | MS2: 3.20"
-    },
-    {
-      "league": "İspanya La Liga",
-      "home": "UD Ibiza",
-      "away": "Gimnàstic de Tarragona",
-      "time": "21:30",
-      "date": "06.12.2026",
-      "odds": "MS1: 1.57 | X: 3.65 | MS2: 4.90"
+      "odds": "MS1: 2.50 | X: 2.95 | MS2: 3.10"
     },
     {
       "league": "İspanya La Liga",
@@ -161,6 +97,14 @@
       "time": "22:30",
       "date": "06.12.2026",
       "odds": "MS1: 1.80 | X: 3.25 | MS2: 3.95"
+    },
+    {
+      "league": "İspanya La Liga",
+      "home": "UD Ibiza",
+      "away": "Gimnàstic de Tarragona",
+      "time": "22:30",
+      "date": "06.12.2026",
+      "odds": "MS1: 1.57 | X: 3.65 | MS2: 4.90"
     },
     {
       "league": "İspanya La Liga",
