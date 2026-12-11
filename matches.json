@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T07:32:40.418589",
+  "last_updated": "2026-12-11T00:34:29.744825",
   "source": "Kambi CDN (La Liga)",
   "matches": [
     {
@@ -16,7 +16,7 @@
       "away": "Sevilla",
       "time": "23:00",
       "date": "11.12.2026",
-      "odds": "MS1: 3.95 | X: 3.45 | MS2: 1.95"
+      "odds": "MS1: 4.10 | X: 3.50 | MS2: 1.90"
     },
     {
       "league": "İspanya La Liga",
@@ -32,7 +32,7 @@
       "away": "Atlético Madrid B",
       "time": "15:00",
       "date": "12.12.2026",
-      "odds": "MS1: 1.70 | X: 3.65 | MS2: 3.95"
+      "odds": "MS1: 1.68 | X: 3.70 | MS2: 3.95"
     },
     {
       "league": "İspanya La Liga",
@@ -40,7 +40,7 @@
       "away": "Alaves",
       "time": "16:00",
       "date": "12.12.2026",
-      "odds": "MS1: 2.65 | X: 3.35 | MS2: 2.63"
+      "odds": "MS1: 2.70 | X: 3.30 | MS2: 2.63"
     },
     {
       "league": "İspanya La Liga",
@@ -72,7 +72,7 @@
       "away": "FC Barcelona",
       "time": "20:30",
       "date": "12.12.2026",
-      "odds": "MS1: 16.00 | X: 9.00 | MS2: 1.14"
+      "odds": "MS1: 18.00 | X: 9.50 | MS2: 1.12"
     },
     {
       "league": "İspanya La Liga",
@@ -80,7 +80,7 @@
       "away": "Villarreal CF B",
       "time": "20:45",
       "date": "12.12.2026",
-      "odds": "MS1: 2.75 | X: 2.95 | MS2: 2.40"
+      "odds": "MS1: 2.70 | X: 3.10 | MS2: 2.35"
     },
     {
       "league": "İspanya La Liga",
@@ -88,7 +88,7 @@
       "away": "UD Logroñés",
       "time": "20:45",
       "date": "12.12.2026",
-      "odds": "MS1: 2.75 | X: 3.20 | MS2: 2.28"
+      "odds": "MS1: 2.75 | X: 3.25 | MS2: 2.25"
     },
     {
       "league": "İspanya La Liga",
@@ -108,11 +108,11 @@
     },
     {
       "league": "İspanya La Liga",
-      "home": "Real Madrid Castilla",
-      "away": "Real Zaragoza",
-      "time": "23:00",
+      "home": "Gimnàstic de Tarragona",
+      "away": "Antequera CF",
+      "time": "20:45",
       "date": "12.12.2026",
-      "odds": "MS1: 2.50 | X: 3.10 | MS2: 2.50"
+      "odds": "MS1: 2.40 | X: 3.05 | MS2: 2.70"
     },
     {
       "league": "İspanya La Liga",
@@ -124,11 +124,51 @@
     },
     {
       "league": "İspanya La Liga",
+      "home": "Real Madrid Castilla",
+      "away": "Real Zaragoza",
+      "time": "23:00",
+      "date": "12.12.2026",
+      "odds": "MS1: 2.50 | X: 3.10 | MS2: 2.50"
+    },
+    {
+      "league": "İspanya La Liga",
+      "home": "Athletic Club Bilbao II",
+      "away": "UD Ourense",
+      "time": "14:00",
+      "date": "13.12.2026",
+      "odds": "MS1: 1.41 | X: 4.10 | MS2: 6.25"
+    },
+    {
+      "league": "İspanya La Liga",
+      "home": "Racing de Ferrol",
+      "away": "Cacereño",
+      "time": "14:00",
+      "date": "13.12.2026",
+      "odds": "MS1: 1.82 | X: 3.25 | MS2: 3.85"
+    },
+    {
+      "league": "İspanya La Liga",
       "home": "Atlético Madrid",
       "away": "Valencia",
       "time": "16:00",
       "date": "13.12.2026",
       "odds": "MS1: 1.32 | X: 5.25 | MS2: 9.50"
+    },
+    {
+      "league": "İspanya La Liga",
+      "home": "Real Murcia",
+      "away": "Real Jaén CF",
+      "time": "18:00",
+      "date": "13.12.2026",
+      "odds": "MS1: 1.54 | X: 3.70 | MS2: 5.10"
+    },
+    {
+      "league": "İspanya La Liga",
+      "home": "CD Extremadura",
+      "away": "Arenas Club de Getxo",
+      "time": "18:00",
+      "date": "13.12.2026",
+      "odds": "MS1: 1.43 | X: 4.20 | MS2: 5.75"
     },
     {
       "league": "İspanya La Liga",
@@ -140,11 +180,27 @@
     },
     {
       "league": "İspanya La Liga",
+      "home": "Real Avilés CF",
+      "away": "Merida AD",
+      "time": "20:15",
+      "date": "13.12.2026",
+      "odds": "MS1: 2.12 | X: 3.30 | MS2: 2.90"
+    },
+    {
+      "league": "İspanya La Liga",
       "home": "Real Sociedad",
       "away": "Getafe",
       "time": "20:30",
       "date": "13.12.2026",
       "odds": "MS1: 1.57 | X: 4.00 | MS2: 5.80"
+    },
+    {
+      "league": "İspanya La Liga",
+      "home": "Hércules CF",
+      "away": "UD Ibiza",
+      "time": "22:30",
+      "date": "13.12.2026",
+      "odds": "MS1: 2.32 | X: 3.05 | MS2: 2.80"
     },
     {
       "league": "İspanya La Liga",
@@ -212,19 +268,19 @@
     },
     {
       "league": "İspanya La Liga",
-      "home": "Getafe",
-      "away": "Levante",
-      "time": "20:30",
-      "date": "20.12.2026",
-      "odds": "MS1: 2.33 | X: 3.20 | MS2: 3.20"
-    },
-    {
-      "league": "İspanya La Liga",
       "home": "Alaves",
       "away": "Elche",
       "time": "20:30",
       "date": "20.12.2026",
       "odds": "MS1: 1.80 | X: 3.60 | MS2: 4.50"
+    },
+    {
+      "league": "İspanya La Liga",
+      "home": "Getafe",
+      "away": "Levante",
+      "time": "20:30",
+      "date": "20.12.2026",
+      "odds": "MS1: 2.33 | X: 3.20 | MS2: 3.20"
     },
     {
       "league": "İspanya La Liga",
