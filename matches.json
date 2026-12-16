@@ -1,14 +1,38 @@
 {
-  "last_updated": "2026-12-15T12:54:04.789448",
+  "last_updated": "2026-12-16T06:13:43.826822",
   "source": "Kambi CDN (La Liga)",
   "matches": [
+    {
+      "league": "İspanya La Liga",
+      "home": "Atlético Madrid B",
+      "away": "Algeciras CF",
+      "time": "21:00",
+      "date": "18.12.2026",
+      "odds": "MS1: 1.89 | X: 3.35 | MS2: 3.50"
+    },
+    {
+      "league": "İspanya La Liga",
+      "home": "UD Logroñés",
+      "away": "Real Unión",
+      "time": "22:30",
+      "date": "18.12.2026",
+      "odds": "MS1: 1.88 | X: 3.35 | MS2: 3.50"
+    },
+    {
+      "league": "İspanya La Liga",
+      "home": "UD Ibiza",
+      "away": "Real Murcia",
+      "time": "23:15",
+      "date": "18.12.2026",
+      "odds": "MS1: 1.92 | X: 3.20 | MS2: 3.50"
+    },
     {
       "league": "İspanya La Liga",
       "home": "Sevilla",
       "away": "Racing Santander",
       "time": "16:00",
       "date": "19.12.2026",
-      "odds": "MS1: 1.50 | X: 4.50 | MS2: 5.80"
+      "odds": "MS1: 1.52 | X: 4.50 | MS2: 5.75"
     },
     {
       "league": "İspanya La Liga",
@@ -16,7 +40,7 @@
       "away": "Espanyol",
       "time": "18:15",
       "date": "19.12.2026",
-      "odds": "MS1: 2.20 | X: 3.30 | MS2: 3.35"
+      "odds": "MS1: 2.18 | X: 3.35 | MS2: 3.35"
     },
     {
       "league": "İspanya La Liga",
@@ -24,7 +48,7 @@
       "away": "Villarreal",
       "time": "20:30",
       "date": "19.12.2026",
-      "odds": "MS1: 2.95 | X: 3.55 | MS2: 2.28"
+      "odds": "MS1: 2.90 | X: 3.55 | MS2: 2.30"
     },
     {
       "league": "İspanya La Liga",
@@ -32,7 +56,7 @@
       "away": "Real Sociedad",
       "time": "23:00",
       "date": "19.12.2026",
-      "odds": "MS1: 1.12 | X: 9.50 | MS2: 18.00"
+      "odds": "MS1: 1.11 | X: 10.50 | MS2: 18.00"
     },
     {
       "league": "İspanya La Liga",
@@ -48,15 +72,7 @@
       "away": "Atlético Madrid",
       "time": "18:15",
       "date": "20.12.2026",
-      "odds": "MS1: 3.95 | X: 3.45 | MS2: 1.94"
-    },
-    {
-      "league": "İspanya La Liga",
-      "home": "Alaves",
-      "away": "Elche",
-      "time": "20:30",
-      "date": "20.12.2026",
-      "odds": "MS1: 1.79 | X: 3.65 | MS2: 4.50"
+      "odds": "MS1: 4.00 | X: 3.45 | MS2: 1.93"
     },
     {
       "league": "İspanya La Liga",
@@ -64,7 +80,15 @@
       "away": "Levante",
       "time": "20:30",
       "date": "20.12.2026",
-      "odds": "MS1: 2.38 | X: 3.15 | MS2: 3.10"
+      "odds": "MS1: 2.35 | X: 3.20 | MS2: 3.15"
+    },
+    {
+      "league": "İspanya La Liga",
+      "home": "Alaves",
+      "away": "Elche",
+      "time": "20:30",
+      "date": "20.12.2026",
+      "odds": "MS1: 1.80 | X: 3.60 | MS2: 4.50"
     },
     {
       "league": "İspanya La Liga",
@@ -136,7 +160,7 @@
       "away": "Elche",
       "time": "20:30",
       "date": "03.01.2027",
-      "odds": "MS1: 2.48 | X: 3.50 | MS2: 2.75"
+      "odds": "MS1: 2.45 | X: 3.50 | MS2: 2.75"
     },
     {
       "league": "İspanya La Liga",
