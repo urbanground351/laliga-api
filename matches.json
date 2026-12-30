@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T00:03:24.885323",
+  "last_updated": "2026-12-30T06:00:08.232278",
   "source": "Kambi CDN (La Liga)",
   "matches": [
     {
@@ -32,7 +32,7 @@
       "away": "FC Barcelona",
       "time": "23:00",
       "date": "02.01.2027",
-      "odds": "MS1: 12.00 | X: 7.00 | MS2: 1.20"
+      "odds": "MS1: 12.50 | X: 7.50 | MS2: 1.19"
     },
     {
       "league": "İspanya La Liga",
@@ -64,7 +64,7 @@
       "away": "Athletic Bilbao",
       "time": "20:30",
       "date": "03.01.2027",
-      "odds": "MS1: 4.20 | X: 4.00 | MS2: 1.77"
+      "odds": "MS1: 4.35 | X: 4.10 | MS2: 1.73"
     },
     {
       "league": "İspanya La Liga",
@@ -72,7 +72,7 @@
       "away": "Deportivo A Coruña",
       "time": "23:00",
       "date": "03.01.2027",
-      "odds": "MS1: 1.86 | X: 3.55 | MS2: 4.25"
+      "odds": "MS1: 1.85 | X: 3.55 | MS2: 4.25"
     },
     {
       "league": "İspanya La Liga",
@@ -160,7 +160,7 @@
       "away": "Celta Vigo",
       "time": "23:00",
       "date": "11.01.2027",
-      "odds": "MS1: 1.98 | X: 3.35 | MS2: 3.95"
+      "odds": "MS1: 1.96 | X: 3.40 | MS2: 3.95"
     }
   ]
 }
