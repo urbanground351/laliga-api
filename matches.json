@@ -1,46 +1,22 @@
 {
-  "last_updated": "2027-01-02T10:44:37.497329",
+  "last_updated": "2027-01-02T17:07:57.943886",
   "source": "Kambi CDN (La Liga)",
   "matches": [
     {
       "league": "İspanya La Liga",
-      "home": "Mirandés",
-      "away": "Cultural Leonesa",
-      "time": "15:00",
-      "date": "02.01.2027",
-      "odds": "MS1: 2.12 | X: 3.05 | MS2: 3.10"
-    },
-    {
-      "league": "İspanya La Liga",
-      "home": "Rayo Vallecano",
-      "away": "Atlético Madrid",
-      "time": "16:00",
-      "date": "02.01.2027",
-      "odds": "MS1: 5.00 | X: 4.10 | MS2: 1.64"
-    },
-    {
-      "league": "İspanya La Liga",
-      "home": "Levante",
-      "away": "Valencia",
-      "time": "18:15",
-      "date": "02.01.2027",
-      "odds": "MS1: 2.63 | X: 3.30 | MS2: 2.70"
-    },
-    {
-      "league": "İspanya La Liga",
       "home": "Real Madrid Castilla",
       "away": "CE Europa",
-      "time": "18:30",
+      "time": "18:31",
       "date": "02.01.2027",
-      "odds": "MS1: 1.44 | X: 4.00 | MS2: 5.75"
+      "odds": "Oran Yok"
     },
     {
       "league": "İspanya La Liga",
       "home": "Gimnàstic de Tarragona",
       "away": "CF Rayo Majadahonda",
-      "time": "19:30",
+      "time": "19:31",
       "date": "02.01.2027",
-      "odds": "MS1: 2.18 | X: 3.00 | MS2: 3.05"
+      "odds": "MS1: 1.62 | X: 2.95 | MS2: 6.40"
     },
     {
       "league": "İspanya La Liga",
@@ -48,7 +24,7 @@
       "away": "Osasuna",
       "time": "20:30",
       "date": "02.01.2027",
-      "odds": "MS1: 1.61 | X: 4.20 | MS2: 5.20"
+      "odds": "MS1: 1.60 | X: 4.25 | MS2: 5.10"
     },
     {
       "league": "İspanya La Liga",
@@ -72,7 +48,7 @@
       "away": "FC Barcelona",
       "time": "23:00",
       "date": "02.01.2027",
-      "odds": "MS1: 15.00 | X: 8.00 | MS2: 1.16"
+      "odds": "MS1: 13.00 | X: 7.50 | MS2: 1.18"
     },
     {
       "league": "İspanya La Liga",
@@ -96,7 +72,7 @@
       "away": "Sevilla",
       "time": "16:00",
       "date": "03.01.2027",
-      "odds": "MS1: 1.87 | X: 3.85 | MS2: 3.80"
+      "odds": "MS1: 1.86 | X: 3.85 | MS2: 3.85"
     },
     {
       "league": "İspanya La Liga",
@@ -144,7 +120,7 @@
       "away": "Getafe",
       "time": "18:15",
       "date": "03.01.2027",
-      "odds": "MS1: 1.07 | X: 12.50 | MS2: 26.00"
+      "odds": "MS1: 1.08 | X: 11.50 | MS2: 25.00"
     },
     {
       "league": "İspanya La Liga",
@@ -184,7 +160,7 @@
       "away": "Elche",
       "time": "20:30",
       "date": "03.01.2027",
-      "odds": "MS1: 2.48 | X: 3.45 | MS2: 2.75"
+      "odds": "MS1: 2.48 | X: 3.50 | MS2: 2.75"
     },
     {
       "league": "İspanya La Liga",
@@ -192,7 +168,7 @@
       "away": "Athletic Bilbao",
       "time": "20:30",
       "date": "03.01.2027",
-      "odds": "MS1: 4.60 | X: 4.30 | MS2: 1.65"
+      "odds": "MS1: 4.35 | X: 4.20 | MS2: 1.71"
     },
     {
       "league": "İspanya La Liga",
@@ -208,7 +184,7 @@
       "away": "Deportivo A Coruña",
       "time": "23:00",
       "date": "03.01.2027",
-      "odds": "MS1: 1.88 | X: 3.55 | MS2: 4.20"
+      "odds": "MS1: 1.89 | X: 3.50 | MS2: 4.10"
     },
     {
       "league": "İspanya La Liga",
@@ -224,7 +200,7 @@
       "away": "Alaves",
       "time": "23:00",
       "date": "04.01.2027",
-      "odds": "MS1: 1.70 | X: 4.00 | MS2: 4.60"
+      "odds": "MS1: 1.71 | X: 3.90 | MS2: 4.70"
     },
     {
       "league": "İspanya La Liga",
@@ -248,7 +224,7 @@
       "away": "Racing Santander",
       "time": "16:00",
       "date": "09.01.2027",
-      "odds": "MS1: 1.18 | X: 8.00 | MS2: 13.00"
+      "odds": "MS1: 1.18 | X: 7.50 | MS2: 13.00"
     },
     {
       "league": "İspanya La Liga",
@@ -272,7 +248,7 @@
       "away": "Real Sociedad",
       "time": "16:00",
       "date": "10.01.2027",
-      "odds": "MS1: 2.35 | X: 3.45 | MS2: 2.95"
+      "odds": "MS1: 2.33 | X: 3.50 | MS2: 2.90"
     },
     {
       "league": "İspanya La Liga",
@@ -288,7 +264,7 @@
       "away": "Málaga",
       "time": "18:15",
       "date": "10.01.2027",
-      "odds": "MS1: 1.64 | X: 3.90 | MS2: 5.30"
+      "odds": "MS1: 1.64 | X: 3.85 | MS2: 5.30"
     },
     {
       "league": "İspanya La Liga",
@@ -296,7 +272,7 @@
       "away": "Villarreal",
       "time": "20:30",
       "date": "10.01.2027",
-      "odds": "MS1: 1.91 | X: 3.80 | MS2: 3.70"
+      "odds": "MS1: 1.93 | X: 3.85 | MS2: 3.60"
     },
     {
       "league": "İspanya La Liga",
